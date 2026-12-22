@@ -1,5 +1,7 @@
 # OpenFraudLabs Agent Kit
 
+[![tests](https://github.com/OpenFraudLabs/agent-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/OpenFraudLabs/agent-kit/actions/workflows/tests.yml)
+
 **Build AI agents for money decisions that a bank, an auditor or a regulator can trust.**
 
 Most agent frameworks help an AI get a task done. This kit is about proving *why* each step was taken. Every agent built with it:
